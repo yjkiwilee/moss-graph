@@ -1,0 +1,21 @@
+{
+  "name": "moss-graph",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "http-server . -o -c-1",
+    "lint": "oxlint",
+    "format": "oxfmt"
+  },
+  "dependencies": {
+    "@pixi/3d": "^0.1.0",
+    "pixi.js": "^8.23.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "oxfmt": "^0.75.0",
+    "oxlint": "^1.90.0"
+  }
+}
